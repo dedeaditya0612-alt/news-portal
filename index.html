@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">NEWS.ID</div>
+
+    <nav>
+      <ul>
+        <li><a href="#" onclick="getNews('terbaru')">Terbaru</a></li>
+        <li><a href="#" onclick="getNews('nasional')">Nasional</a></li>
+        <li><a href="#" onclick="getNews('internasional')">Internasional</a></li>
+        <li><a href="#" onclick="getNews('ekonomi')">Ekonomi</a></li>
+        <li><a href="#" onclick="getNews('olahraga')">Olahraga</a></li>
+        <li><a href="#" onclick="getNews('teknologi')">Teknologi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Portal Berita Indonesia</h1>
+      <p>Berita terbaru dan terpercaya setiap hari.</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news-section">
+    <h2 id="category-title">Berita Terbaru</h2>
+
+    <div class="news-container" id="news-container">
+      <!-- DATA API -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 News Portal Indonesia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
